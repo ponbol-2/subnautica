@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <link rel="stylesheet" href="style.css">
+  <title>Atividades</title>
+</head>
+
+<body>
+
+<header>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="fatos.html">Fatos</a>
+    <a href="conservacao.html">Conservação</a>
+    <a href="leituras.html">Leituras</a>
+    <a href="multimidia.html">Multimídia</a>
+    <a href="comentarios.html">Comentários</a>
+    <a href="atividades.html">Atividades</a>
+  </nav>
+</header>
+
+<div class="container">
+  <h1>Quiz: Qual animal marinho você seria?</h1>
+
+  <div class="quiz-item">
+    <p>1. Você prefere:</p>
+    <label><input type="radio" name="q1" value="golfinho"> Velocidade e inteligência</label><br>
+    <label><input type="radio" name="q1" value="tartaruga"> Calma e paciência</label><br>
+    <label><input type="radio" name="q1" value="tubarao"> Força e determinação</label>
+  </div>
+
+  <button onclick="finalizar()">Descobrir</button>
+
+  <div class="result" id="result"></div>
+</div>
+
+<script>
+function finalizar() {
+  let r = document.querySelector('input[name=\"q1\"]:checked');
+
+  if (!r) {
+    document.getElementById('result').innerHTML = "Escolha uma opção!";
+    return;
+  }
+
+  if (r.value === "golfinho") {
+    document.getElementById('result').innerHTML = "Você seria um Golfinho! 🐬";
+  }
+  if (r.value === "tartaruga") {
+    document.getElementById('result').innerHTML = "Você seria uma Tartaruga-Marinha! 🐢";
+  }
+  if (r.value === "tubarao") {
+    document.getElementById('result').innerHTML = "Você seria um Tubarão! 🦈";
+  }
+}
+</script>
+
+</body>
+</html>
